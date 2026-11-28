@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+config.plist.bak-*
+config.plist.before-*
+*.swp
