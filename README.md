@@ -46,7 +46,7 @@ Graphics/Displays:
           Connection Type: Internal
 ```
 
-内屏、独显、Metal 全部到位，这是这套配置最值得记录的一点。
+内屏、独显、Metal 全部到位。
 
 ---
 
@@ -245,9 +245,7 @@ BIOS 层键盘正常，进到 OC 选择界面后任何键都没反应（方向�
 
 Wi-Fi 与蓝牙驱动都不处理睡眠唤醒。合盖/休眠可能直接黑屏或掉设备。**建议关机。**
 
-### 3. 触控板没有 Windows 那样的"轻点拖动"
-
-macOS 默认没有"点按拖动"。要开：系统设置 → 辅助功能 → 指针控制 → 触控板选项 → 勾选"使用触控板拖移" → 选"三指拖移"。
+### 3. 触控板鼠标问题已修复
 
 ### 4. 音频默认静音
 
@@ -287,7 +285,7 @@ sudo pmset -a disablesleep 1
 **代价**：合盖也不睡，装包会热、会费电。恢复：`sudo pmset -a disablesleep 0`。
 **注意**：`disablesleep` 属于电源管理设置，正常重启会保留；但**重装系统后需要重新执行**。
 
-### 9. 触控板偶发开机不识别
+### 9. 触控板偶发开机不识别（少量）
 
 **现象**：某次开机后触控板完全无反应，重启可恢复。
 
@@ -301,7 +299,7 @@ active, busy 0 (12766 ms)
 
 **兜底方案**：若重启后仍不恢复，在 boot-args 里加回 `-vi2c-force-polling`，放弃中断模式改轮询。代价是响应略钝、偶有串点。
 
-### 10. 亮度不可调，调的时候屏幕闪
+### 10. 亮度调节问题，调节亮度屏幕闪烁
 
 按键能把值写进 NVRAM，可验证：
 
@@ -406,7 +404,7 @@ config.plist 参考哈希（脱敏后版本为 `67A36A14…C20818F`，替换 SMB
 ## 十五、致谢
 
 - [HJQI1001/r9000p-macos26-efi](https://github.com/HJQI1001/r9000p-macos26-efi) —— 本配置的 EFI 基础与大部分文档
-- NullMoth —— 非官方 NVIDIA macOS 驱动，让这台机器的独显能真正干活
+- NullMoth —— 非官方 NVIDIA macOS 驱动
 - WTLWireless（watchthelight-labs）—— MT7925 Wi-Fi / 蓝牙驱动
 - Acidanthera —— OpenCore、Lilu、VirtualSMC、VoodooPS2 等基础设施
 - 1401 团队 —— 打包的安装器与驱动安装工具
