@@ -5,7 +5,7 @@
 ![GPU](https://img.shields.io/badge/GPU-RTX%205070%20Laptop-76B900)
 ![Status](https://img.shields.io/badge/status-working-brightgreen)
 
-一台 **Legion R7000P ADR10 / 板号 83LV** 的黑苹果配置存档。核心难点是这台机器**没有核显输出、只有 NVIDIA RTX 5070 Laptop 独显直连内屏**，最终通过 NullMoth 的非官方 NVIDIA 驱动让独显接管了内屏并拿到 Metal 4。
+ **Legion R7000P ADR10 / 板号 83LV** 的黑苹果配置存档。核心难点是这台机器**没有核显输出、只有 NVIDIA RTX 5070 Laptop 独显直连内屏**，最终通过 NullMoth 的非官方 NVIDIA 驱动让独显接管了内屏并拿到 Metal 4。
 
 本仓库/本文件夹只保存 **EFI 与配置**，不含 macOS 安装镜像，不含任何 Apple 专有二进制。
 
